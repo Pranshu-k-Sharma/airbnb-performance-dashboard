@@ -54,7 +54,7 @@ The `.pbix` file is about 150 MB, which is over GitHub's 100 MB limit, so it's h
 ## Data
 Airbnb data for over 250K listings in 10 major cities, including information about hosts, pricing, location and room type, along with over 5 million historical reviews.
 
-Source: [DATASET NAME AND LINK].
+Source: Airbnb Listings & Reviews (https://mavenanalytics.io/data-playground/airbnb-listings-reviews).
 The full dataset isn't included because of its size.
 
 ## Credits
